@@ -1,5 +1,11 @@
 # React Image Lightbox
 
+> **This repository is a copy.** It holds the code of [frontend-collective/react-image-lightbox](https://github.com/frontend-collective/react-image-lightbox), a React lightbox component. Its authors archived the original. [Taskade](https://www.taskade.com) keeps this copy public because the Taskade app build installs the component from this repository. Taskade does not develop the component here, and issues are off.
+>
+> The branch [`allow-custom-content`](https://github.com/taskade/react-image-lightbox/tree/allow-custom-content) holds the one change by Taskade: the props `mainCustomContent`, `nextCustomContent` and `prevCustomContent`. The text below is the README of the original from 2020.
+>
+> More from Taskade: the [hosted MCP server](https://www.taskade.com/docs/mcp), the [agent skills](https://github.com/taskade/skills) (`npx skills add taskade/skills`), the [CLI](https://github.com/taskade/cli) (`npx @taskade/cli plug`) and the [app kit template](https://github.com/taskade/app-kit-template).
+
 [![NPM](https://nodei.co/npm/react-image-lightbox.png)](https://npmjs.org/package/react-image-lightbox) [![Build Status](https://travis-ci.org/frontend-collective/react-image-lightbox.svg?branch=master)](https://travis-ci.org/frontend-collective/react-image-lightbox) [![Coverage Status](https://coveralls.io/repos/github/frontend-collective/react-image-lightbox/badge.svg?branch=master)](https://coveralls.io/github/frontend-collective/react-image-lightbox?branch=master)
 
 [![RIL Snapshot](https://user-images.githubusercontent.com/4413963/31209033-78f60df0-a9c3-11e7-8f83-69998d46973e.png)](https://frontend-collective.github.io/react-image-lightbox/)
